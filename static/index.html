@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Investigative Journalism Agent</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/css/tokens.css">
+<link rel="stylesheet" href="/static/css/layout.css">
+<link rel="stylesheet" href="/static/css/components.css">
+</head>
+<body>
+<header id="hdr"></header>
+<div id="banner"></div>
+<main id="app"></main>
+<div class="modal" id="modal"><div class="sheet" id="sheet"></div></div>
+<input type="file" id="fPdf" multiple accept="application/pdf,.pdf" hidden>
+<input type="file" id="fDir" webkitdirectory multiple hidden>
+<input type="file" id="fCase" accept="application/json,.json" hidden>
+<script src="/static/vendor/tesseract/tesseract.min.js"></script>
+<script type="module" src="/static/js/app.js"></script>
+</body>
+</html>
